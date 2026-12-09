@@ -2,6 +2,15 @@
 All notable changes to this project will be documented in this file. See [conventional commits](https://www.conventionalcommits.org/) for commit guidelines.
 
 - - -
+## [0.2.13](https://github.com/gnarr/rooterr/compare/662f463045378695e08383a3ad19aa6ede46be6f..0.2.13) - 2026-12-09
+#### Bug Fixes
+- (**deps**) update rust crate sha2 to 0.11 - ([18586c4](https://github.com/gnarr/rooterr/commit/18586c4d25dc0960f893fb863aa54736e9f4329a)) - renovate[bot]
+#### Miscellaneous Chores
+- (**deps**) update actions/cache action to v6 - ([a069512](https://github.com/gnarr/rooterr/commit/a0695120f2f0ddb91bf30e3b9d10224aef2978d8)) - renovate[bot]
+- (**deps**) update rust crate serde to v1.0.230 - ([662f463](https://github.com/gnarr/rooterr/commit/662f463045378695e08383a3ad19aa6ede46be6f)) - renovate[bot]
+
+- - -
+
 ## [0.2.12](https://github.com/gnarr/rooterr/compare/56f0bed515e700ae62e454c98d32980ceda4b2f3..0.2.12) - 2026-12-09
 #### Bug Fixes
 - (**deps**) update rust crate toml to v1 - ([9f85158](https://github.com/gnarr/rooterr/commit/9f8515816a7903c1492ef5fec4f16b893405bab8)) - renovate[bot]
