@@ -2,6 +2,24 @@
 All notable changes to this project will be documented in this file. See [conventional commits](https://www.conventionalcommits.org/) for commit guidelines.
 
 - - -
+## [0.2.12](https://github.com/gnarr/rooterr/compare/56f0bed515e700ae62e454c98d32980ceda4b2f3..0.2.12) - 2026-12-09
+#### Bug Fixes
+- (**deps**) update rust crate toml to v1 - ([9f85158](https://github.com/gnarr/rooterr/commit/9f8515816a7903c1492ef5fec4f16b893405bab8)) - renovate[bot]
+#### Miscellaneous Chores
+- (**deps**) update rust docker tag to v1.100 - ([4e86f0c](https://github.com/gnarr/rooterr/commit/4e86f0c9955320c1c9dc5f869247095c7c1b9370)) - renovate[bot]
+- (**deps**) update rust crate tokio to v1.54.1 - ([efd035d](https://github.com/gnarr/rooterr/commit/efd035d58bcca37a98ea45ec46245b54b508ade9)) - renovate[bot]
+- (**deps**) update rust crate serde_json to v1.0.157 - ([22e3345](https://github.com/gnarr/rooterr/commit/22e334580d0a8e5705be1d164ce43522295c7cf5)) - renovate[bot]
+- (**deps**) update rust crate thiserror to v2.0.21 - ([a51b3ba](https://github.com/gnarr/rooterr/commit/a51b3ba24c6561b1a99feefe2f5c3a57842af352)) - renovate[bot]
+- (**deps**) update rust crate serde to v1.0.229 - ([76643fe](https://github.com/gnarr/rooterr/commit/76643fe4b8396c966f6977cbe4f18a915cf31596)) - renovate[bot]
+- (**deps**) update rust crate tokio-stream to v0.1.19 - ([a0d6ee9](https://github.com/gnarr/rooterr/commit/a0d6ee976868bdb63b5e6926ff3fb19f4461e317)) - renovate[bot]
+- (**deps**) update rust crate serde_json to v1.0.154 - ([d01c564](https://github.com/gnarr/rooterr/commit/d01c5649f54691907a638fc96960b3a2adbb9f34)) - renovate[bot]
+- (**deps**) update rust crate chrono to v0.4.45 - ([2cb5514](https://github.com/gnarr/rooterr/commit/2cb551485594c008c8e2a07aa0aebddb565cc1cc)) - renovate[bot]
+- (**deps**) update rust crate async-trait to v0.1.92 - ([7884baa](https://github.com/gnarr/rooterr/commit/7884baa93161cc48283ffab822745c09e1e0badf)) - renovate[bot]
+- (**deps**) update rust crate anyhow to v1.0.105 - ([915d300](https://github.com/gnarr/rooterr/commit/915d300ae39e842e423e4c66fdbbb8a00798e741)) - renovate[bot]
+- configure Renovate - ([56f0bed](https://github.com/gnarr/rooterr/commit/56f0bed515e700ae62e454c98d32980ceda4b2f3)) - renovate[bot]
+
+- - -
+
 ## [0.2.11](https://github.com/gnarr/rooterr/compare/a667b3d554e162e1cac7e2b29ff4d6eee8192305..0.2.11) - 2026-11-16
 #### Bug Fixes
 - (**llm**) prefer scripted for mockumentaries - ([446354a](https://github.com/gnarr/rooterr/commit/446354a0da6465b977d67f1fdf524e009c66d040)) - Gunnar Cortes
