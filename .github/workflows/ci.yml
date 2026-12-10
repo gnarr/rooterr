@@ -18,10 +18,7 @@ jobs:
           persist-credentials: false
 
       - name: Install Rust
-        uses: dtolnay/rust-toolchain@master
-        with:
-          toolchain: 1.95.0
-          components: rustfmt, clippy
+        run: rustup toolchain install --no-self-update
 
       - name: Check formatting
         run: cargo fmt --check

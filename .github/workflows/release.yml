@@ -175,7 +175,7 @@ jobs:
 
       - name: Install Rust
         if: steps.release_input.outputs.mode == 'auto'
-        uses: dtolnay/rust-toolchain@stable
+        run: rustup toolchain install --no-self-update
 
       - name: Restore cargo-edit
         id: cargo_edit_cache
@@ -183,7 +183,7 @@ jobs:
         uses: actions/cache@v6
         with:
           path: ~/.cargo/bin/cargo-set-version
-          key: cargo-edit-${{ runner.os }}-${{ runner.arch }}-${{ env.CARGO_EDIT_VERSION }}
+          key: cargo-edit-${{ runner.os }}-${{ runner.arch }}-${{ env.CARGO_EDIT_VERSION }}-${{ hashFiles('rust-toolchain.toml') }}
 
       - name: Install cargo-edit
         if: steps.release_input.outputs.mode == 'auto' && steps.cargo_edit_cache.outputs.cache-hit != 'true'
