@@ -10,7 +10,7 @@ axum = { version = "0.8.9", features = ["macros"] }
 chrono = { version = "0.4", features = ["serde"] }
 maud = { version = "0.27.0", features = ["axum"] }
 r2d2 = "0.8"
-r2d2_sqlite = { version = "0.34.0", features = ["bundled"] }
+r2d2_sqlite = { version = "0.38.0", features = ["bundled"] }
 reqwest = { version = "0.12", default-features = false, features = ["json", "rustls-tls"] }
 rusqlite = { version = "0.39.0", features = ["bundled"] }
 serde = { version = "1.0", features = ["derive"] }
