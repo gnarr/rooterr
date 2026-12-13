@@ -2,6 +2,20 @@
 All notable changes to this project will be documented in this file. See [conventional commits](https://www.conventionalcommits.org/) for commit guidelines.
 
 - - -
+## [0.2.14](https://github.com/gnarr/rooterr/compare/eb479438da999dc92ee72d95c4b5f430c396bffa..0.2.14) - 2026-12-13
+#### Bug Fixes
+- (**deps**) repair Maud, reqwest, and SQLite upgrades - ([804e362](https://github.com/gnarr/rooterr/commit/804e362185f1a80b7613f3032d8bf9d0e9b3d23f)) - Gunnar Cortes
+#### Continuous Integration
+- align toolchains on Rust 1.100 - ([3e0a88f](https://github.com/gnarr/rooterr/commit/3e0a88f616e8f4ded18f6db9d0f4410f61a9e2aa)) - Gunnar Cortes
+- add Rust checks for main - ([eb47943](https://github.com/gnarr/rooterr/commit/eb479438da999dc92ee72d95c4b5f430c396bffa)) - Gunnar Cortes
+#### Miscellaneous Chores
+- (**deps**) update rust crate tokio to v1.54.2 - ([6c7d61b](https://github.com/gnarr/rooterr/commit/6c7d61b5f1a51cd97edab1d6f898c859af4d0c9f)) - renovate[bot]
+- (**deps**) update rust crate chrono to v0.4.46 - ([9312a2b](https://github.com/gnarr/rooterr/commit/9312a2b5ea0a199e556d5858ebbfdc91927072e7)) - renovate[bot]
+- (**deps**) update actions/download-artifact action to v8 - ([b3ded6c](https://github.com/gnarr/rooterr/commit/b3ded6c5b5720a8e42c3aefadbc766d42f637114)) - renovate[bot]
+- (**deps**) update actions/checkout action to v7 - ([9e7faf5](https://github.com/gnarr/rooterr/commit/9e7faf5eecc78eec06aec3ceee599526a19018eb)) - renovate[bot]
+
+- - -
+
 ## [0.2.13](https://github.com/gnarr/rooterr/compare/662f463045378695e08383a3ad19aa6ede46be6f..0.2.13) - 2026-12-09
 #### Bug Fixes
 - (**deps**) update rust crate sha2 to 0.11 - ([18586c4](https://github.com/gnarr/rooterr/commit/18586c4d25dc0960f893fb863aa54736e9f4329a)) - renovate[bot]
