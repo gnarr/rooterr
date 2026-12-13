@@ -10,7 +10,7 @@ use axum::{
     },
     routing::{get, post},
 };
-use maud::{DOCTYPE, Markup, PreEscaped, html};
+use maud::{DOCTYPE, Html, html};
 use serde::Deserialize;
 use tokio_stream::{StreamExt, wrappers::BroadcastStream};
 
@@ -146,7 +146,7 @@ async fn index(State(services): State<Arc<AppServices>>) -> impl IntoResponse {
             html! {
                 (top_nav(None))
                 (decision_history(&decisions))
-                script { (PreEscaped(HISTORY_SCRIPT)) }
+                script { (Html::from_already_escaped_const(HISTORY_SCRIPT)) }
             },
         )
         .into_response(),
@@ -216,13 +216,13 @@ async fn series_detail(
         html! {
             (top_nav(Some("series_detail")))
             (series_content_region(&decision_view))
-            script { (PreEscaped(DETAIL_SCRIPT)) }
+            script { (Html::from_already_escaped_const(DETAIL_SCRIPT)) }
         },
     )
     .into_response()
 }
 
-fn top_nav(active: Option<&str>) -> Markup {
+fn top_nav(active: Option<&str>) -> Html {
     html! {
         nav class="top-nav" {
             a href="/" class=[active.is_none().then_some("active")] { "Decision History" }
@@ -300,7 +300,7 @@ fn webhook_token_valid(
             == Some(expected)
 }
 
-fn page(title: &str, body: Markup) -> Markup {
+fn page(title: &str, body: Html) -> Html {
     html! {
         (DOCTYPE)
         html lang="en" {
@@ -308,7 +308,7 @@ fn page(title: &str, body: Markup) -> Markup {
                 meta charset="utf-8";
                 meta name="viewport" content="width=device-width, initial-scale=1";
                 title { (title) }
-                style { (PreEscaped(STYLE)) }
+                style { (Html::from_already_escaped_const(STYLE)) }
             }
             body {
                 main {
@@ -409,7 +409,7 @@ const DETAIL_SCRIPT: &str = r#"
 })();
 "#;
 
-fn llm_run(run: &LlmRun) -> Markup {
+fn llm_run(run: &LlmRun) -> Html {
     html! {
         article class="run" {
             h3 { (&run.provider) " / " (&run.model) }
@@ -432,7 +432,7 @@ fn llm_run(run: &LlmRun) -> Markup {
     }
 }
 
-fn history_row(decision: &Decision) -> Markup {
+fn history_row(decision: &Decision) -> Html {
     html! {
         tr id=(format!("decision-row-{}", decision.id)) data-decision-id=(decision.id) {
             td {
@@ -448,7 +448,7 @@ fn history_row(decision: &Decision) -> Markup {
     }
 }
 
-fn decision_history(decisions: &[Decision]) -> Markup {
+fn decision_history(decisions: &[Decision]) -> Html {
     html! {
         h1 { "Rooterr" }
         section class="panel" {
@@ -476,7 +476,7 @@ fn decision_history(decisions: &[Decision]) -> Markup {
     }
 }
 
-fn status_content(view: &StatusPageView) -> Markup {
+fn status_content(view: &StatusPageView) -> Html {
     html! {
         h1 { "System Status" }
         p class="muted" { "Checked at " (&view.checked_at) }
@@ -521,9 +521,9 @@ fn status_content(view: &StatusPageView) -> Markup {
 fn status_section(
     title: &str,
     subtitle: Option<&str>,
-    footer: Option<Markup>,
+    footer: Option<Html>,
     section: &StatusSection,
-) -> Markup {
+) -> Html {
     html! {
         article class="status-block" {
             div class="status-block-header" {
@@ -551,7 +551,7 @@ fn status_section(
     }
 }
 
-fn root_folder_list(folders: &[StatusRootFolderView], empty_message: &str) -> Markup {
+fn root_folder_list(folders: &[StatusRootFolderView], empty_message: &str) -> Html {
     if folders.is_empty() {
         return html! { p class="muted" { (empty_message) } };
     }
@@ -578,7 +578,7 @@ fn root_folder_list(folders: &[StatusRootFolderView], empty_message: &str) -> Ma
     }
 }
 
-fn recent_decision_summary(summary: &RecentDecisionSummary) -> Markup {
+fn recent_decision_summary(summary: &RecentDecisionSummary) -> Html {
     html! {
         @if summary.sample_size == 0 {
             p class="muted" { "No decisions have been recorded yet." }
@@ -594,7 +594,7 @@ fn recent_decision_summary(summary: &RecentDecisionSummary) -> Markup {
     }
 }
 
-fn series_content_region(view: &DecisionView) -> Markup {
+fn series_content_region(view: &DecisionView) -> Html {
     html! {
         div id="series-detail-content" data-decision-id=(view.decision.id) {
             (series_content(view))
@@ -602,7 +602,7 @@ fn series_content_region(view: &DecisionView) -> Markup {
     }
 }
 
-fn series_content(view: &DecisionView) -> Markup {
+fn series_content(view: &DecisionView) -> Html {
     let decision = &view.decision;
 
     html! {
