@@ -14,6 +14,10 @@ RUN --mount=type=cache,target=/app/target \
 
 FROM debian:bookworm-slim
 
+RUN apt-get update && \
+    apt-get install -y --no-install-recommends ca-certificates && \
+    rm -rf /var/lib/apt/lists/*
+
 RUN useradd --system --create-home --uid 10001 rooterr
 WORKDIR /app
 COPY --from=builder /app/build/rooterr /usr/local/bin/rooterr

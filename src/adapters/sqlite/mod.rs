@@ -3,8 +3,10 @@ use std::path::Path;
 use anyhow::{Context, Result};
 use async_trait::async_trait;
 use r2d2::Pool;
-use r2d2_sqlite::SqliteConnectionManager;
-use rusqlite::{OptionalExtension, params};
+use r2d2_sqlite::{
+    SqliteConnectionManager,
+    rusqlite::{self, OptionalExtension, params},
+};
 
 use crate::{
     domain::{
