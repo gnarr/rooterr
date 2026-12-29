@@ -2,6 +2,19 @@
 All notable changes to this project will be documented in this file. See [conventional commits](https://www.conventionalcommits.org/) for commit guidelines.
 
 - - -
+## [0.2.15](https://github.com/gnarr/rooterr/compare/de0797e15ba271a5984a455a37e4175217845394..0.2.15) - 2026-12-29
+#### Bug Fixes
+- (**deps**) update rust crate r2d2_sqlite to 0.39.0 - ([b0dcea2](https://github.com/gnarr/rooterr/commit/b0dcea251070f1d9d185f8fa67de3cd242bdbd2f)) - renovate[bot]
+#### Miscellaneous Chores
+- (**deps**) update rust crate tokio to v1.55.1 - ([e97f3ee](https://github.com/gnarr/rooterr/commit/e97f3ee7cc3d5aa4e754af0168fd075ba749c8a6)) - renovate[bot]
+- (**deps**) update rust docker tag to v1.101 - ([05930ab](https://github.com/gnarr/rooterr/commit/05930abeeec1da4f6e0c35c20007ba0f0e7aa2d7)) - renovate[bot]
+- (**deps**) update rust crate async-trait to v0.1.95 - ([930f91f](https://github.com/gnarr/rooterr/commit/930f91ff78e12bade437daf4e1036cb0ef54f919)) - renovate[bot]
+- (**deps**) update rust to 1.101 - ([d34a2a2](https://github.com/gnarr/rooterr/commit/d34a2a27a7c570f4a6834b506b5fa119bdb5dd65)) - renovate[bot]
+- (**deps**) update rust crate tokio to v1.55.0 - ([2f41836](https://github.com/gnarr/rooterr/commit/2f41836ec348451d0d6ddeeba621a4188931c291)) - renovate[bot]
+- (**deps**) update tokio-tracing monorepo - ([de0797e](https://github.com/gnarr/rooterr/commit/de0797e15ba271a5984a455a37e4175217845394)) - renovate[bot]
+
+- - -
+
 ## [0.2.14](https://github.com/gnarr/rooterr/compare/eb479438da999dc92ee72d95c4b5f430c396bffa..0.2.14) - 2026-12-13
 #### Bug Fixes
 - (**deps**) repair Maud, reqwest, and SQLite upgrades - ([804e362](https://github.com/gnarr/rooterr/commit/804e362185f1a80b7613f3032d8bf9d0e9b3d23f)) - Gunnar Cortes
